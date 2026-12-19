@@ -1,0 +1,9 @@
+POST http://localhost:3001/api/blogs
+Content-Type: application/json
+
+{
+    "title": "La odisea de homero",
+    "author": "Matt Gronning",
+    "url": "https://fullstackopen.com/es/about",
+    "likes": 3
+}
